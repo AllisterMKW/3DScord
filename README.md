@@ -1,4 +1,3 @@
-<p align="center"><img src="resources/logo.png" width="128" alt="3DScord logo"></p>
 
 # 3DScord
 
