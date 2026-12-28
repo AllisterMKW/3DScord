@@ -2,17 +2,9 @@
 
 # 3DScord
 
-[Leer en español](README.es.md)
-
-![License](https://img.shields.io/badge/license-GPLv3-green)
-![Platform](https://img.shields.io/badge/platform-Nintendo%203DS-red)
-[![Build](https://github.com/IkerPlays/3DScord/actions/workflows/build.yml/badge.svg)](https://github.com/IkerPlays/3DScord/actions/workflows/build.yml)
-[![Latest release](https://img.shields.io/github/v/release/IkerPlays/3DScord?label=release)](https://github.com/IkerPlays/3DScord/releases/latest)
-
 **A Discord client for the Nintendo 3DS.** Chat, voice calls, your profile and your servers, on both screens.
 
-3DScord is a fork of [TriCord](https://github.com/2b-zipper/TriCord) by 2b-zipper (GPLv3), maintained by IkerPlays.
-See the [wiki](https://github.com/IkerPlays/3DScord/wiki) for guides, [ROADMAP.md](ROADMAP.md) for what is planned and [CHANGELOG.md](CHANGELOG.md) for what changed.
+3DScord is a fork of [TriCord](https://github.com/2b-zipper/TriCord) by 2b-zipper (GPLv3), maintained by AllisterMKW.
 
 > **Disclaimer.** This is an unofficial client made for educational purposes. It is not affiliated with or endorsed by
 > Discord Inc. You use it at your own risk: the authors are not responsible for data loss, account problems or
@@ -54,7 +46,7 @@ It needs custom firmware (Luma3DS is the tested one).
 
 ## Installation
 
-1. Download `3DScord.cia` or `3DScord.3dsx` from the [latest release](https://github.com/IkerPlays/3DScord/releases/latest).
+1. Download `3DScord.cia` or `3DScord.3dsx` from the [latest release](https://github.com/AllisterMKW/3DScord/releases/latest).
 2. **CIA:** install it with FBI. **3DSX:** copy it to `/3ds/3DScord/` on the SD card and start it from the Homebrew Launcher.
 3. Start 3DScord and log in.
 
@@ -68,8 +60,7 @@ from the Homebrew Launcher.
 
 | Kind | What it is |
 | --- | --- |
-| **Stable** (`v0.2.0`) | Tested versions. Every second devbuild cycle ends in one. |
-| **Devbuild** (`v0.2.1-dev.12`) | Work in progress, published after each finished phase of the roadmap. Turn on **Settings > Updates > Include Devbuilds** to receive them. |
+| **Stable** (`v0.2.0`) | Tested versions. Every second devbuild cycle ends in one.
 
 ### Login methods
 
@@ -119,20 +110,6 @@ GitHub Actions builds every push (`.github/workflows/build.yml`). Run that workf
 devkitPro: libctru, citro3d, citro2d, libcurl, mbedTLS, zlib. Bundled in `library/`: rapidjson, stb_image, qrcodegen,
 ThorVG, Opus, WebRTC AECM, MLSPP and libdave. The license texts are in [romfs/licenses](romfs/licenses) and are
 embedded in the `.3dsx` and `.cia`.
-
-## Resumen en español
-
-3DScord es un cliente de Discord para la Nintendo 3DS, basado en TriCord. Incluye chat con menciones `@usuario`, llamadas de voz con cifrado de extremo a
-extremo, tu cámara (delantera y trasera) y compartir pantalla (Go Live, también desde el menú HOME) en las New 3DS / New 2DS XL, notificaciones, 13 temas
-(con alto contraste y apto para daltonismo), ajustes de tu cuenta de Discord, actualizaciones dentro de la app con notas de la versión y un
-[plan de desarrollo](ROADMAP.md) por fases. Hay una [wiki](https://github.com/IkerPlays/3DScord/wiki) con guías. Instálalo con el `.cia` (FBI) o el
-`.3dsx` (Homebrew Launcher) desde [Releases](https://github.com/IkerPlays/3DScord/releases). Funciona en 3DS y 2DS (sin vídeo) y en New 3DS / New 2DS XL; no en la Nintendo DS.
-
-## Farewell
-
-3DScord reaches its final version, **1.2.0**. It started as a fork of [TriCord](https://github.com/2b-zipper/TriCord) and grew into a Discord client with voice calls, camera, screen sharing (Go Live), video links and a lot of small comforts, on a console that was never meant to do any of it.
-
-Thank you to 2b-zipper and every TriCord contributor, to the translators, and to everyone who tested a devbuild and sent a report. There will be **no more updates**: the code is free (GPLv3), so fork it and make it yours. The app keeps working for as long as Discord's API does not change. It was a pleasure. See you on Discord!
 
 ## Credits and license
 
