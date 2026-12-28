@@ -51,11 +51,11 @@ GRAPHICS	:=	gfx
 GFXBUILD	:=	$(BUILD)
 ROMFS		:=	romfs
 APP_TITLE	:=	3DScord
-APP_DESCRIPTION	:=	Discord client for Nintendo 3DS
-APP_AUTHOR	:=	IkerPlays
+APP_DESCRIPTION	:= Discord client for Nintendo 3DS
+APP_AUTHOR	:=	AllisterMKW
 
-APP_PRODUCT_CODE := CTR-N-TRCD
-APP_UNIQUE_ID := 0xTRCD
+APP_PRODUCT_CODE := CTR-N-DCRD
+APP_UNIQUE_ID := 0xD709A
 RESOURCES := resources
 APP_INFO := $(RESOURCES)/AppInfo
 BANNER_AUDIO := $(RESOURCES)/audio
