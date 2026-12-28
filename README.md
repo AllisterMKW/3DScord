@@ -95,7 +95,7 @@ You need [devkitPro](https://devkitpro.org/wiki/Getting_Started) with devkitARM,
 the `.cia`.
 
 ```bash
-git clone https://github.com/IkerPlays/3DScord.git
+git clone https://github.com/AllisterMKW/3DScord.git
 cd 3DScord
 make -j$(nproc)
 ```
